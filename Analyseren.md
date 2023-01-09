@@ -46,6 +46,9 @@ Daarbij zal er ook een presentatie worden gegeven door elke student die ongeveer
 
 
 # User story
+Naar aanleiding van bovenstaande opdrachtomschrijving heb ik een user story geformuleerd:
+
+"_User story_"
 
 # Trello
 
