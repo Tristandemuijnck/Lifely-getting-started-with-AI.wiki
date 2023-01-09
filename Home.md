@@ -1,4 +1,4 @@
-Deze wiki beschrijft het werkproces gedurende het toolgankelijkheid project in de "look-and-feel-corporate-identity" task.
+Deze wiki beschrijft het werkproces gedurende het "the-startup-responsive-interactieve-website" project.
 
 Hieronder staan links naar de verschillende fases van de dev-lifecycle die ik doorlopen heb tijdens het werken aan dit project.
 
