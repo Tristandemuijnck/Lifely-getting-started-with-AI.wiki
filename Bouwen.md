@@ -9,3 +9,7 @@ Setting up css
 ![image](https://user-images.githubusercontent.com/43402897/212189327-3aaf053b-0b5d-49a9-abd8-114e2bbb3280.png)
 ![image](https://user-images.githubusercontent.com/43402897/212189380-1a634a1f-59d1-4746-90b1-9128160726db.png)
 
+After reset
+![image](https://user-images.githubusercontent.com/43402897/212189882-6b22ba59-0106-465b-8c95-96bc1241a44a.png)
+
+
