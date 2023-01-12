@@ -54,7 +54,7 @@ Naar aanleiding van bovenstaande opdrachtomschrijving heb ik een user story gefo
 Om dit project overzichtelijk te maken, maak ik gebruik van een Trello board.
 Hierin maak ik onderscheid tussen twee onderdelen, onderdelen die specifiek bij de Lifely site horen en onderdelen die van belang zijn binnen de dev-lifecycle.
 
-![image](https://user-images.githubusercontent.com/43402897/211869703-812b1b23-fad5-4306-88d6-e6ec60f755ac.png)
+![image](https://user-images.githubusercontent.com/43402897/211869703-812b1b23-fad5-4306-88d6-e6ec60f755ac.png)<br>
 <img src="https://user-images.githubusercontent.com/43402897/211870098-a7c52fad-8e10-42fd-a5b8-a1d9d72a3cc6.png" height=400>
 <img src="https://user-images.githubusercontent.com/43402897/211871473-0fd525b5-8c26-4502-b5e6-574f6d1eab5a.png" height=400>
 
