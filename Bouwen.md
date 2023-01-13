@@ -1,4 +1,12 @@
-Bouwen page
+# Mappenstructuur
+Ik ben de bouwfase begonnen met het maken van een goede mappenstructuur. Hieronder valt een apart mapje voor de styling, scripts en assets.
+Het assets mapje is ook weer verdeeld voor de verschillende soorten assets zoals logo, font, studio, icons en cases.
+
+|<img src="https://user-images.githubusercontent.com/43402897/212358205-7f7e2c15-e433-4ef4-804b-3c76ba5cf184.png" width=200>|<img src="https://user-images.githubusercontent.com/43402897/212358118-e42267c6-74da-4d25-9a54-75f522c28f87.png" width=200>|
+|:--:|:--:|
+|*Project folder*|*Assets folder*|
+
+
 
 Base content - no styling
 ![image](https://user-images.githubusercontent.com/43402897/212189119-1f6f0fe0-9686-4f77-b71c-517711761f7a.png)
