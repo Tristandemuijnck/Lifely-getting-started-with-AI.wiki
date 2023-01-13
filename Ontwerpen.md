@@ -43,5 +43,9 @@ Na het maken van alle LoFi schetsen ben ik begonnen met het maken van de breakdo
 |:--:|:--:|:--:|
 |*Read more*|*Footer navigation*|*Tagline & Credentials*|
 
+### Desktop
 
+| <img src="https://user-images.githubusercontent.com/43402897/212349444-3481331a-70eb-43eb-a77c-05b1dab3e9be.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/212349462-b5107bac-b759-4b59-b84d-1fee70ccffe8.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/212349477-3b0062ca-54ba-47d2-9fe4-2b8ffc0ab044.png" width=400> |
+|:--:|:--:|:--:|
+|*Hero, Quote & Steps*|*Cases, Contact, Read more & Footer navigation*|*Tagline & Credentials*|
 
