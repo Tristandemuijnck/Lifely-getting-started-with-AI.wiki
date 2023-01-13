@@ -30,4 +30,18 @@ Vervolgens ben ik aan de slag gegaan met het maken van een desktop versie.
 
 ***
 
-### Breakdown
+## Breakdown
+Na het maken van alle LoFi schetsen ben ik begonnen met het maken van de breakdown schetsen.
+
+### Mobile
+
+| <img src="https://user-images.githubusercontent.com/43402897/212346370-25346367-4aa3-423f-bb98-99bdb615c1bc.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/212346553-96575243-e210-40f7-a571-8ae9df131da9.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/212346734-c11caa8a-eba0-477e-83b7-33e0a3fdae15.png" width=400> |
+|:--:|:--:|:--:|
+|*Hero & Quote*|*Steps*|*Cases & Contact*|
+
+| <img src="https://user-images.githubusercontent.com/43402897/212347023-a763ba99-239d-4ef7-8258-5aab66456e15.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/212347038-6e44ccfa-78a5-41cf-a761-a5f52c7e0648.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/212347048-4b429cb8-b3d3-4f16-af91-a8519ea85442.png" width=400> |
+|:--:|:--:|:--:|
+|*Read more*|*Footer navigation*|*Tagline & Credentials*|
+
+
+
