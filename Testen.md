@@ -1,1 +1,26 @@
-Testen page
+# Feedback
+Tijdens dit project heb ik op meerdere momenten feedback gekregen over het design van de website en over de achterliggende code.
+Hieronder volgt deze feedback.
+
+## Code/Design-Review 
+Tijdens deze review is er naar mijn code en design gekeken voor dit project. Hiervoor zijn de volgende issues aangemaakt:
+
+### Tips
+* HTML validator errors oplossen - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/3)
+* Images bevatten nog geen source - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/4)
+* Mogelijk ander code format voor navigatie - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/5)
+* Section mist heading - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/8)
+* Font sizes mogelijk in root zetten - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/9)
+* Alternatieven voor fontawesome onderzoeken - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/11)
+* Contrast checken - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/15)
+* Semantische alternatieven - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/19)
+* Stylen op basis van id (#) - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/20)
+
+### Tops
+Naast de tips heb ik ook tops gekregen:
+
+* Goede mappen structuur in de assets folder - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/1)
+* Goed gebruik van comments in code - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/2)
+* Goed gebruik van br element - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/6)
+* Design ziet er strak uit - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/12)
+* Duidelijke naamgeving van custom properties - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/13)
