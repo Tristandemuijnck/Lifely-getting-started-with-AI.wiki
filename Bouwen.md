@@ -6,10 +6,13 @@ Het assets mapje is ook weer verdeeld voor de verschillende soorten assets zoals
 |:--:|:--:|
 |*Project folder*|*Assets folder*|
 
+# Content
+Ik ben begonnen met het maken van alle elementen en heb alle content in de code gezet zonder styling toe te passen.
 
+|<img src="https://user-images.githubusercontent.com/43402897/212189119-1f6f0fe0-9686-4f77-b71c-517711761f7a.png" width=200>|
+|:--:|
+|*Content zonder styling*|
 
-Base content - no styling
-![image](https://user-images.githubusercontent.com/43402897/212189119-1f6f0fe0-9686-4f77-b71c-517711761f7a.png)
 
 Setting up css
 ![image](https://user-images.githubusercontent.com/43402897/212189246-5c1047cb-e2dd-4d62-aded-baef969c49ae.png)
