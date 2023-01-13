@@ -49,3 +49,6 @@ Na het maken van alle LoFi schetsen ben ik begonnen met het maken van de breakdo
 |:--:|:--:|:--:|
 |*Hero, Quote & Steps*|*Cases, Contact, Read more & Footer navigation*|*Tagline & Credentials*|
 
+***
+
+## HiFi
