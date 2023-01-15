@@ -24,3 +24,4 @@ After reset
 ![image](https://user-images.githubusercontent.com/43402897/212189882-6b22ba59-0106-465b-8c95-96bc1241a44a.png)
 
 # Mobile V1
+![127 0 0 1_5500_](https://user-images.githubusercontent.com/43402897/212564833-181023be-dcd6-4424-8e93-d693e0f6d210.png)
