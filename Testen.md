@@ -26,3 +26,10 @@ Naast de tips heb ik ook tops gekregen:
 * Goed gebruik van br element - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/6)
 * Design ziet er strak uit - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/12)
 * Duidelijke naamgeving van custom properties - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/13)
+
+***
+
+## Html Validator
+Ook heb ik de website getest met de Html validator.
+
+<img src="https://user-images.githubusercontent.com/43402897/213942639-dd6cf573-7d53-4149-b829-3d903d2f8eb6.png" width=600>
