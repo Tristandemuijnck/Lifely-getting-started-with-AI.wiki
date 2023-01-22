@@ -59,3 +59,9 @@ Na het maken van de mobile versie ben ik begonnen met het maken van de verschill
 |:--:|:--:|
 |*Contact & Related*|*Navigation footer, Tagline & Credentials*|
 
+# Animaties
+Na het toevoegen van alle media queries ben ik bezig geweest met het toevoegen van animaties om de website iets dynamischer te maken. Ik heb hierbij gebruik gemaakt van de gsap library. Alle animaties worden door middel van scrollen op de website geactiveerd. Dit doe ik met de scrolltrigger plugin binnen gsap.
+
+![website](https://user-images.githubusercontent.com/43402897/213940084-2f2fd626-efd3-4f04-a9d3-0a92c6a72a18.gif)
+
+
