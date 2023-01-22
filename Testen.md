@@ -15,6 +15,8 @@ Tijdens deze review is er naar mijn code en design gekeken voor dit project. Hie
 * Contrast checken - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/15)
 * Semantische alternatieven - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/19)
 * Stylen op basis van id (#) - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/20)
+* Missende heading - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/21)
+* Menu glitch - (https://github.com/Tristandemuijnck/the-startup-responsive-interactieve-website/issues/25)
 
 ### Tops
 Naast de tips heb ik ook tops gekregen:
