@@ -52,3 +52,8 @@ Na het maken van alle LoFi schetsen ben ik begonnen met het maken van de breakdo
 ***
 
 ## HiFi
+Nu ik alle LoFi schetsen gemaakt heb, kan ik beginnen aan het maken van een hifi schets.
+
+| <img src="https://user-images.githubusercontent.com/43402897/213937750-b9bd9cd3-2909-44f0-8773-208282c9206c.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/213937752-5b7094b5-994d-4b93-a744-02fea4a8f7af.png" width=400> |
+|:--:|:--:|
+|*Hero, Quote & Steps*|*Cases, Contact, Related, Navigation, Tagline & Credentials*|
