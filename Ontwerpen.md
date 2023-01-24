@@ -57,3 +57,22 @@ Nu ik alle LoFi schetsen gemaakt heb, kan ik beginnen aan het maken van een hifi
 | <img src="https://user-images.githubusercontent.com/43402897/213937750-b9bd9cd3-2909-44f0-8773-208282c9206c.png" width=400> | <img src="https://user-images.githubusercontent.com/43402897/213937752-5b7094b5-994d-4b93-a744-02fea4a8f7af.png" width=400> |
 |:--:|:--:|
 |*Hero, Quote & Steps*|*Cases, Contact, Related, Navigation, Tagline & Credentials*|
+
+***
+
+## Animatie
+Ten slotte heb ik de verschillende animaties geschetst.
+
+| <img src="https://user-images.githubusercontent.com/43402897/214324016-c0280ace-cb61-4bdc-8efd-e24ee471a82c.png" width=400> |
+|:--:|
+|*Hero en steps*|
+
+| <img src="https://user-images.githubusercontent.com/43402897/214324057-969b27e3-ec06-4f20-b03f-cfecab38df41.png" width=600> |
+|:--:|
+|*Menu versie 1*|
+
+| <img src="https://user-images.githubusercontent.com/43402897/214324080-5027fc3b-1651-4945-9b65-d3011f30c590.png" width=600> |
+|:--:|
+|*Menu versie 2*|
+
+
