@@ -33,3 +33,10 @@ Naast de tips heb ik ook tops gekregen:
 Ook heb ik de website getest met de Html validator.
 
 <img src="https://user-images.githubusercontent.com/43402897/213942639-dd6cf573-7d53-4149-b829-3d903d2f8eb6.png" width=600>
+
+***
+
+## Lighthouse
+Ten slotte voer ik een lighthouse test uit.
+
+<img src="https://user-images.githubusercontent.com/43402897/214703090-be3692d1-e266-4a56-83f1-2dca666eee92.png" width=600>
